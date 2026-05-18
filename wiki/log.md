@@ -19,3 +19,10 @@
 ## [2026-05-05] schema | 模板初始化
 
 從 `架構.md`（LLM Wiki）+ `deusyu/harness-engineering`（Harness Engineering）兩份資料合併出此模板。建立三層結構（raw / wiki / schema）、漸進式 AGENTS.md、機械化檢查（W1–W4）。
+
+## [2026-05-18] ingest | 中級會計學 Ch11 折舊、減損與折耗
+
+- source: `raw/中級會計學-20260518T121953Z-3-001/中級會計學/Ch11_Kieso_IFRS5E_PPT - new_250314_211513.pdf`
+- summary: `wiki/summaries/2025-03-14-ch11-depreciation-impairments.md`
+- 影響頁：`entities/kieso-ifrs-5e.md`（新建）、`concepts/depreciation.md`（新建）、`concepts/impairment.md`（新建）
+- 新增 Open Questions：0 條

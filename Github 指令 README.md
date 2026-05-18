@@ -16,7 +16,7 @@ git pull origin main
 
 ```bash
 git add .
-git commit -m "update: $(date '+%Y-%m-%d %H:%M:%S')"
+git commit -m "update: $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
 git push origin main
 ```
 

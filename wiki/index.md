@@ -5,19 +5,16 @@
 
 ## Entities
 
-<!-- 範例：
-- [Lalit Maganti](entities/lalit-maganti.md) — 個人開發者，AI 三個月造出八年想做的東西
--->
-
-_(empty — ingest 第一份 source 後 LLM 會把實體頁列在這裡)_
+- [Kieso Intermediate Accounting (IFRS 5E)](entities/kieso-ifrs-5e.md)
 
 ## Concepts
 
-_(empty)_
+- [Depreciation (折舊)](concepts/depreciation.md)
+- [Impairment (減損)](concepts/impairment.md)
 
 ## Summaries（每份 source 一頁）
 
-_(empty)_
+- [中級會計學 Ch11 折舊、減損與折耗](summaries/2025-03-14-ch11-depreciation-impairments.md)
 
 ## Syntheses（跨 source 綜合）
 
@@ -27,10 +24,10 @@ _(empty)_
 
 | 類型 | 頁數 |
 |------|------|
-| Entities | 0 |
-| Concepts | 0 |
-| Summaries | 0 |
+| Entities | 1 |
+| Concepts | 2 |
+| Summaries | 1 |
 | Syntheses | 1 |
-| **Total** | **1** |
+| **Total** | **5** |
 
-最後更新：`{{LLM 每次寫 index 時填今天日期}}`
+最後更新：2026-05-18

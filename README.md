@@ -79,7 +79,8 @@ wiki/
 .claude/skills/
 ├── ingest/SKILL.md  ← 「新資料進來時」的完整步驟（共 7 步）
 ├── query/SKILL.md   ← 「回答問題時」的完整步驟（共 5 步）
-└── lint/SKILL.md    ← 「健康檢查時」的完整步驟（A/B 兩階段）
+├── lint/SKILL.md    ← 「健康檢查時」的完整步驟（A/B 兩階段）
+└── diagram/SKILL.md ← 「產生圖表時」的完整步驟
 
 prompts/             ← 工具中立的「薄殼」，內容只是指向上面的 skill
 ```
@@ -172,7 +173,8 @@ Harness-Wiki-LLM/
 ├── prompts/                    # Layer 3 轉介薄殼 — 給非 Claude Code 工具的入口
 │   ├── ingest.md               #   薄殼，指向 .claude/skills/ingest/SKILL.md
 │   ├── query.md                #   薄殼，指向 .claude/skills/query/SKILL.md
-│   └── lint.md                 #   薄殼，指向 .claude/skills/lint/SKILL.md
+│   ├── lint.md                 #   薄殼，指向 .claude/skills/lint/SKILL.md
+│   └── diagram.md              #   薄殼，指向 .claude/skills/diagram/SKILL.md
 │
 ├── scripts/
 │   └── check-consistency.sh   # 機械化守門（W1–W4）：孤兒頁、缺索引、斷連結、缺 summary
@@ -184,6 +186,7 @@ Harness-Wiki-LLM/
 │   │   ├── ingest/SKILL.md     #     7 步驟：把新 source 整合進 wiki
 │   │   ├── query/SKILL.md      #     5 步驟：針對 wiki 提問並回填 syntheses
 │   │   ├── lint/SKILL.md       #     兩階段：W1–W4 機械化 + B1–B6 語意健康檢查
+│   │   ├── diagram/SKILL.md    #     產生系統架構與技術圖表
 │   │   └── karpathy-guidelines/SKILL.md  # 自動載入的精簡編碼守則
 │   └── Docs/                   #   子目錄寫作規定（原各子目錄 AGENTS.md）
 │       ├── raw-conventions.md          # raw/ 規則（只讀、命名）
@@ -250,6 +253,7 @@ LLM 會：閱讀 → 與你討論重點 → 寫一頁 `wiki/summaries/` → 更�
 | **Ingest** | 你丟新 source 並指示處理 | 讀 → 摘要 → 跨頁更新 → 寫 log | 一次通常觸碰 5–15 個 wiki 頁 |
 | **Query** | 你提問 | 讀 index → 讀相關頁 → 綜合作答 → 詢問是否回填 | 視情況新增 `syntheses/` 一頁 |
 | **Lint** | 你定期觸發 | 找矛盾、孤兒、過期主張、缺頁、可補的網搜題目 | 寫一份 lint 報告，提建議讓你決策 |
+| **Diagram**| 你要求畫圖 | 依據需求選擇樣式，產生 SVG + PNG 圖表 | 產生 `.svg` 與 `.png` 圖表檔案 |
 
 詳細工作流見 `.claude/skills/<name>/SKILL.md`（邏輯本體）；`prompts/<name>.md` 是給非 Claude Code 工具的轉介薄殼。
 
