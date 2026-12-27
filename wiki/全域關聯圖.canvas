@@ -1,0 +1,42 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","text":"# 🌐 全域知識關聯圖\n\n**課程成果**（左側）× **甄試商業新聞**（右側）\n\n🔵 會計 | 🟢 財金 | 🟠 商管 | 🔴 社科 | 🟣 語言 | ⬛ 商業新聞","x":-100,"y":-1000,"width":620,"height":140,"color":"0"},
+		{"id":"news-capital","type":"file","file":"資本市場制度優化與防弊.md","x":1350,"y":350,"width":300,"height":120,"color":"6"},
+		{"id":"file-ifrs","type":"file","file":"課程成果分析/中會IFRS17報告.md","x":-450,"y":-550,"width":300,"height":140,"color":"1"},
+		{"id":"file-ais","type":"file","file":"課程成果分析/會計資訊系統書面報告.md","x":-150,"y":-200,"width":300,"height":140,"color":"1"},
+		{"id":"file-ma","type":"file","file":"課程成果分析/高會併購案分析作業.md","x":-450,"y":150,"width":300,"height":140,"color":"1"},
+		{"id":"analysis","type":"file","file":"課程成果分析/跨域結合分析.md","x":250,"y":100,"width":300,"height":120,"color":"0"},
+		{"id":"map","type":"file","file":"全域知識地圖.md","x":250,"y":-400,"width":300,"height":100,"color":"0"},
+		{"id":"trend-box","type":"text","text":"## 🔮 四大趨勢交匯\n\n1. **合規透明化**：表外融資顯現 → ERP 電子軌跡 → 財報無紙化\n2. **ESG 實質化**：員工健康整合 → 碳關稅因應 → 強制ESG評鑑\n3. **數位普惠 × 行為風險**：記帳App → NFC支付 → DEPs遊戲化\n4. **全球監理趨同**：SEC裁罰 → IOSCO藍圖 → 台灣擴充既有法規","x":-100,"y":700,"width":1380,"height":620,"color":"0"},
+		{"id":"file-modus","type":"file","file":"課程成果分析/BUSINESS PLAN-MODUS.md","x":-960,"y":-270,"width":300,"height":140,"color":"6"},
+		{"id":"file-questionnaire","type":"file","file":"課程成果分析/MY REPORT OF QUESTIONNAIRE.md","x":-660,"y":540,"width":300,"height":140,"color":"3"},
+		{"id":"file-usa","type":"file","file":"課程成果分析/認識今日的美國.md","x":700,"y":-930,"width":300,"height":140,"color":"2"},
+		{"id":"file-shipping","type":"file","file":"課程成果分析/從財報數據看航運三雄股價.md","x":-510,"y":-930,"width":300,"height":140,"color":"4"},
+		{"id":"news-fintech","type":"file","file":"新興數位金融與科技監理.md","x":650,"y":550,"width":300,"height":120,"color":"5"},
+		{"id":"news-index","type":"file","file":"證券期貨局商業新聞彙整.md","x":1200,"y":-300,"width":300,"height":120,"color":"0"},
+		{"id":"news-cathay","type":"file","file":"國泰世華董事長兼職案.md","x":1440,"y":-720,"width":300,"height":120,"color":"2"},
+		{"id":"news-esg","type":"file","file":"ESG評鑑與綠色證券認證.md","x":500,"y":-610,"width":300,"height":120,"color":"4"}
+	],
+	"edges":[
+		{"id":"e-ais-cathay","fromNode":"file-ais","fromSide":"right","toNode":"news-cathay","toSide":"left","color":"2","label":"A1: 內控制度失靈"},
+		{"id":"e-ma-capital","fromNode":"file-ma","fromSide":"right","toNode":"news-capital","toSide":"left","color":"6","label":"A2: 公平交易法審查"},
+		{"id":"e-ais-capital","fromNode":"file-ais","fromSide":"right","toNode":"news-capital","toSide":"left","color":"1","label":"A3: 資訊透明即時性"},
+		{"id":"e-ifrs-capital","fromNode":"file-ifrs","fromSide":"right","toNode":"news-capital","toSide":"top","color":"1","label":"A4: 會計準則×揭露"},
+		{"id":"e-modus-esg","fromNode":"file-modus","fromSide":"right","toNode":"news-esg","toSide":"left","color":"4","label":"B1: ESG商業整合"},
+		{"id":"e-ais-esg","fromNode":"file-ais","fromSide":"top","toNode":"news-esg","toSide":"bottom","color":"4","label":"B2: 碳關稅×供應鏈ESG"},
+		{"id":"e-usa-fintech","fromNode":"file-usa","fromSide":"right","toNode":"news-fintech","toSide":"top","color":"2","label":"C1: SEC監理哲學"},
+		{"id":"e-usa-newsindex","fromNode":"file-usa","fromSide":"right","toNode":"news-index","toSide":"left","color":"2","label":"C2: 全球金融制度比較"},
+		{"id":"e-shipping-fintech","fromNode":"file-shipping","fromSide":"right","toNode":"news-fintech","toSide":"left","color":"5","label":"D1: 散戶行為偏誤"},
+		{"id":"e-shipping-capital","fromNode":"file-shipping","fromSide":"right","toNode":"news-capital","toSide":"bottom","color":"6","label":"D2: ETF持股上限"},
+		{"id":"e-questionnaire-fintech","fromNode":"file-questionnaire","fromSide":"right","toNode":"news-fintech","toSide":"left","color":"3","label":"D3: 數位消費行為"},
+		{"id":"e-ifrs-shipping","fromNode":"file-ifrs","fromSide":"bottom","toNode":"file-shipping","toSide":"top","color":"1","label":"★★★ 航運業財報"},
+		{"id":"e-ifrs-ma","fromNode":"file-ifrs","fromSide":"bottom","toNode":"file-ma","toSide":"top","color":"1","label":"★★★ IFRS準則"},
+		{"id":"e-ais-ma","fromNode":"file-ais","fromSide":"bottom","toNode":"file-ma","toSide":"top","color":"1","label":"★★ 企業治理"},
+		{"id":"e-usa-shipping","fromNode":"file-usa","fromSide":"left","toNode":"file-shipping","toSide":"top","color":"2","label":"★★ 全球總經×航運"},
+		{"id":"e-modus-questionnaire","fromNode":"file-modus","fromSide":"bottom","toNode":"file-questionnaire","toSide":"top","color":"6","label":"★ 消費行為"},
+		{"id":"e-cathay-capital","fromNode":"news-cathay","fromSide":"bottom","toNode":"news-capital","toSide":"top","color":"0","label":"防弊與內控"},
+		{"id":"e-esg-index","fromNode":"news-esg","fromSide":"right","toNode":"news-index","toSide":"top","color":"0","label":"永續與綠色"},
+		{"id":"e-fintech-index","fromNode":"news-fintech","fromSide":"right","toNode":"news-index","toSide":"bottom","color":"0","label":"科技監理"},
+		{"id":"e-capital-index","fromNode":"news-capital","fromSide":"left","toNode":"news-index","toSide":"right","color":"0","label":"活絡市場"}
+	]
+}

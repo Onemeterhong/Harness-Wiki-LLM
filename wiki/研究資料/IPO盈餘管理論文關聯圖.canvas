@@ -1,0 +1,41 @@
+{
+	"nodes":[
+		{"id":"title","type":"text","text":"# 🌐 IPO 盈餘管理與會計揭露：四篇核心論文全域關聯地圖\n\n> 本圖表整合四篇盈餘管理與會計報導論文，涵蓋 **台灣 IPO**、**中國 A股 IPO** 與 **美國上市公司 Non-GAAP 監管**。\n\n🔵 **論文一 (陳慶隆等 2010)**：台灣 IPO 強制性預測 × DA 訊號效果\n🟢 **論文二 (王英允等)**：中國 A股 IPO 應計(AEM) vs 真實(REM)盈餘管理 × 定價效率\n🟠 **論文三 (張文賢 2015)**：台灣 IPO 激進型 EM × 金融海嘯期初報酬\n🟣 **論文四 (張立翰等 2024)**：美國 Non-GAAP (C&DIs 鬆綁) × OppSI 認列與 GAAP EM\n🟡 **理論與方法樞紐** | 🔴 **綜合分析文件**","x":-350,"y":-1050,"width":1450,"height":200,"color":"0"},
+		{"id":"synthesis-doc","type":"file","file":"wiki/研究資料/IPO盈餘管理四篇論文分析比較.md","x":200,"y":-820,"width":360,"height":140,"color":"1"},
+		{"id":"hub-theory","type":"text","text":"### 📚 理論基石 (Theoretical Foundations)\n\n- **資訊不對稱理論 (Information Asymmetry)**：發行人 vs. 投資人資訊落差\n- **訊號傳遞理論 (Signaling Theory)**：盈餘預測與 DA 作為品質訊號 (Paper 1)\n- **代理理論 (Agency Theory)**：管理階層盈餘操縱動機 (Paper 2, 3, 4)\n- **市場有效性與定價效率 (Market Pricing Efficiency)**：市場能否看穿 EM (Paper 2, 3)","x":-350,"y":-640,"width":440,"height":210,"color":"3"},
+		{"id":"hub-method","type":"text","text":"### 🔬 計量與模型方法 (Methodologies)\n\n- **應計盈餘管理 (AEM)**：Modified Jones Model (1995) / Performance-Adjusted (Kothari 2005)\n- **真實盈餘管理 (REM)**：Roychowdhury (2006) 三大指標 (CFO, PROD, DISEXP)\n- **因果推論與內生性處理**：\n  - 聯立方程組 (2SLS / 3SLS) (Paper 1)\n  - 雙重差分法 (DiD) (Paper 4)\n  - 兩階段選樣偏誤修正 (Heckman 2-Stage)","x":130,"y":-640,"width":440,"height":210,"color":"3"},
+		{"id":"hub-tensions","type":"text","text":"### ⚖️ 四大核心爭點 (Core Academic Debates)\n\n1. **資訊傳達 vs. 機會主義**：DA 是私有資訊溝通還是欺騙工具？\n2. **AEM vs. REM 替代與隱蔽性**：監管加嚴時企業是否轉向 REM？\n3. **市場辨識力與初次報酬**：投資人能否看穿 EM？為何激進 EM 仍有高期初報酬？\n4. **外生衝擊與法規演進**：金融海嘯與 SEC 制度鬆綁如何重塑公司行為？","x":610,"y":-640,"width":490,"height":210,"color":"3"},
+		{"id":"file-paper1","type":"file","file":"raw/研究資料/初次公開發行公司強制性盈餘預測與策略性會計報導決.md","x":-450,"y":-380,"width":340,"height":120,"color":"5"},
+		{"id":"card-paper1","type":"text","text":"#### 🔵 論文一：台灣 IPO 盈餘預測與 DA 訊號\n\n- **作者**: 陳慶隆、薛敏正、黃正安 (2010)\n- **樣本**: 台灣 IPO 712 家 (1993–2001)\n- **模型**: 2SLS / 3SLS 聯立方程\n- **結論**: 正向 DA 具有**資訊傳達**功能（非純機會主義）；盈餘預測與 DA 呈**相輔相成**關係。","x":-450,"y":-240,"width":340,"height":240,"color":"5"},
+		{"id":"file-paper2","type":"file","file":"raw/研究資料/盈余管理方式与IPO定价效率.md","x":-70,"y":-380,"width":340,"height":120,"color":"4"},
+		{"id":"card-paper2","type":"text","text":"#### 🟢 論文二：中國 IPO 盈餘管理與定價效率\n\n- **作者**: 王英允等\n- **樣本**: 中國 A股 IPO 2,235 家 (1993–2015)\n- **模型**: Vart 前沿模型 / Translog\n- **結論**: **AEM (應計)** 顯著降低定價效率（可被市場辨識並懲罰）；**REM (真實)** 對定價效率無顯著影響（隱蔽性高）。","x":-70,"y":-240,"width":340,"height":240,"color":"4"},
+		{"id":"file-paper3","type":"file","file":"raw/研究資料/盈餘管理與IPO期初報酬：金融海嘯前中後之比較.md","x":310,"y":-380,"width":340,"height":120,"color":"2"},
+		{"id":"card-paper3","type":"text","text":"#### 🟠 論文三：台灣 IPO EM × 金融海嘯期初報酬\n\n- **作者**: 張文賢 (2015)\n- **樣本**: 台灣 IPO 533 家 (2004–2013)\n- **模型**: OLS / GLS 迴歸 (分海嘯前/中/後)\n- **結論**: **激進型 EM** 顯著提高 IPO 期初報酬 (MAIR)；**金融海嘯期間**此效應顯著被放大；海嘯後過度反應減弱。","x":310,"y":-240,"width":340,"height":240,"color":"2"},
+		{"id":"file-paper4","type":"file","file":"raw/研究資料/非 GAAP 盈餘監管制度對盈餘管理的影響：以認列投機.md","x":690,"y":-380,"width":340,"height":120,"color":"6"},
+		{"id":"card-paper4","type":"text","text":"#### 🟣 論文四：美國 Non-GAAP 監管與 GAAP EM\n\n- **作者**: 張立翰、廖家宏、張文瀞 (2024)\n- **樣本**: 美國上市公司 29,494 筆 (2007–2012)\n- **模型**: 雙重差分法 (DiD, 2010 C&DIs 鬆綁)\n- **結論**: 放寬 Non-GAAP 揭露限制，使企業轉向 Non-GAAP 揭露，**進而顯著減少 GAAP 應計盈餘管理 (OppSI)**；GAAP 虧損公司最明顯。","x":690,"y":-240,"width":340,"height":240,"color":"6"},
+		{"id":"box-comparison","type":"text","text":"### 🔍 跨篇對比與對話維度 (Cross-Paper Comparisons)\n\n- **市場結構與制度環境**：\n  - 台灣 (Paper 1 & 3)：強制預測與漲跌幅限制下，發行人的訊息傳播與海嘯情緒影響\n  - 中國 A股 (Paper 2)：散戶主導 + 審核制/註冊制轉型下，AEM 被扣減定價效率\n  - 美國 (Paper 4)：成熟資本市場與 SEC 法規政策（C&DIs）對替代性盈餘管理之牽引\n- **盈餘管理工具分類與演進**：\n  - 應計 (DA/AEM) vs. 真實 (REM) vs. 項目分類 (OppSI) vs. 自願/強制揭露 (Forecast)","x":-350,"y":40,"width":680,"height":260,"color":"0"},
+		{"id":"box-future-topics","type":"text","text":"### 💡 未來研究主題討論切入點 (Research Topic Starters)\n\n1. **多重盈餘管理工具的組合策略**：IPO 公司如何同時配置 AEM、REM 與 Non-GAAP 調整？\n2. **制度監管衝擊下的替代效應**：當規範限制某一種 EM（如 SEC 監理），企業轉向何種隱蔽管道？\n3. **市場投資人結構與辨識效率**：機構法人比例較高之市場，能否正確拆解 OppSI 或 AEM？\n4. **極端個案與宏觀衝擊**：類似金融海嘯或地緣政治衝擊，如何改變 IPO 的定價折價與 EM 激進度？","x":370,"y":40,"width":730,"height":260,"color":"0"}
+	],
+	"edges":[
+		{"id":"e-synth-p1","fromNode":"synthesis-doc","fromSide":"left","toNode":"file-paper1","toSide":"top","color":"1","label":"包含分析"},
+		{"id":"e-synth-p2","fromNode":"synthesis-doc","fromSide":"left","toNode":"file-paper2","toSide":"top","color":"1","label":"包含分析"},
+		{"id":"e-synth-p3","fromNode":"synthesis-doc","fromSide":"right","toNode":"file-paper3","toSide":"top","color":"1","label":"包含分析"},
+		{"id":"e-synth-p4","fromNode":"synthesis-doc","fromSide":"right","toNode":"file-paper4","toSide":"top","color":"1","label":"包含分析"},
+		{"id":"e-theory-p1","fromNode":"hub-theory","fromSide":"bottom","toNode":"card-paper1","toSide":"top","color":"3","label":"訊號傳遞"},
+		{"id":"e-theory-p2","fromNode":"hub-theory","fromSide":"bottom","toNode":"card-paper2","toSide":"top","color":"3","label":"定價效率"},
+		{"id":"e-theory-p3","fromNode":"hub-theory","fromSide":"bottom","toNode":"card-paper3","toSide":"top","color":"3","label":"投資人情緒"},
+		{"id":"e-theory-p4","fromNode":"hub-theory","fromSide":"bottom","toNode":"card-paper4","toSide":"top","color":"3","label":"監管與契約"},
+		{"id":"e-method-p1","fromNode":"hub-method","fromSide":"bottom","toNode":"card-paper1","toSide":"top","color":"3","label":"2SLS 聯立"},
+		{"id":"e-method-p2","fromNode":"hub-method","fromSide":"bottom","toNode":"card-paper2","toSide":"top","color":"3","label":"Jones + Roychowdhury"},
+		{"id":"e-method-p3","fromNode":"hub-method","fromSide":"bottom","toNode":"card-paper3","toSide":"top","color":"3","label":"EM1~EM4 複合"},
+		{"id":"e-method-p4","fromNode":"hub-method","fromSide":"bottom","toNode":"card-paper4","toSide":"top","color":"3","label":"DiD 雙重差分"},
+		{"id":"e-p1-p2","fromNode":"card-paper1","fromSide":"right","toNode":"card-paper2","toSide":"left","color":"1","label":"觀點衝突：資訊性 vs. 損害定價效率"},
+		{"id":"e-p2-p4","fromNode":"card-paper2","fromSide":"right","toNode":"card-paper4","toSide":"left","color":"6","label":"工具替代：AEM vs. REM vs. Non-GAAP (OppSI)"},
+		{"id":"e-p2-p3","fromNode":"card-paper2","fromSide":"right","toNode":"card-paper3","toSide":"left","color":"2","label":"市場反應：定價不效率 vs. 激進EM拉高初次報酬"},
+		{"id":"e-p3-p1","fromNode":"card-paper3","fromSide":"left","toNode":"card-paper1","toSide":"right","color":"5","label":"同為台灣 IPO：強制預測時代 vs. 後海嘯時期"},
+		{"id":"e-file1-card1","fromNode":"file-paper1","fromSide":"bottom","toNode":"card-paper1","toSide":"top","color":"5"},
+		{"id":"e-file2-card2","fromNode":"file-paper2","fromSide":"bottom","toNode":"card-paper2","toSide":"top","color":"4"},
+		{"id":"e-file3-card3","fromNode":"file-paper3","fromSide":"bottom","toNode":"card-paper3","toSide":"top","color":"2"},
+		{"id":"e-file4-card4","fromNode":"file-paper4","fromSide":"bottom","toNode":"card-paper4","toSide":"top","color":"6"}
+	]
+}

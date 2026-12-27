@@ -1,0 +1,235 @@
+{
+  "nodes": [
+    {
+      "id": "hub-accounting",
+      "type": "file",
+      "file": "課程成果分析/領域索引/🔵 會計學群.md",
+      "x": 0,
+      "y": 0,
+      "width": 280,
+      "height": 120,
+      "color": "1"
+    },
+    {
+      "id": "hub-finance",
+      "type": "file",
+      "file": "課程成果分析/領域索引/🟢 財務金融學群.md",
+      "x": 700,
+      "y": -200,
+      "width": 280,
+      "height": 120,
+      "color": "4"
+    },
+    {
+      "id": "hub-business",
+      "type": "file",
+      "file": "課程成果分析/領域索引/🟠 商管與創業學群.md",
+      "x": -700,
+      "y": -200,
+      "width": 280,
+      "height": 120,
+      "color": "6"
+    },
+    {
+      "id": "hub-social",
+      "type": "file",
+      "file": "課程成果分析/領域索引/🔴 社會科學與通識學群.md",
+      "x": 700,
+      "y": 400,
+      "width": 280,
+      "height": 120,
+      "color": "2"
+    },
+    {
+      "id": "hub-language",
+      "type": "file",
+      "file": "課程成果分析/領域索引/🟣 語言與學術寫作學群.md",
+      "x": -700,
+      "y": 400,
+      "width": 280,
+      "height": 120,
+      "color": "3"
+    },
+    {
+      "id": "file-ifrs",
+      "type": "file",
+      "file": "課程成果分析/中會IFRS17報告.md",
+      "x": -200,
+      "y": -250,
+      "width": 300,
+      "height": 140,
+      "color": "1"
+    },
+    {
+      "id": "file-ais",
+      "type": "file",
+      "file": "課程成果分析/會計資訊系統書面報告.md",
+      "x": -200,
+      "y": 250,
+      "width": 300,
+      "height": 140,
+      "color": "1"
+    },
+    {
+      "id": "file-ma",
+      "type": "file",
+      "file": "課程成果分析/高會併購案分析作業.md",
+      "x": 200,
+      "y": 0,
+      "width": 300,
+      "height": 140,
+      "color": "1"
+    },
+    {
+      "id": "file-shipping",
+      "type": "file",
+      "file": "課程成果分析/從財報數據看航運三雄股價.md",
+      "x": 550,
+      "y": -400,
+      "width": 300,
+      "height": 140,
+      "color": "4"
+    },
+    {
+      "id": "file-usa",
+      "type": "file",
+      "file": "課程成果分析/認識今日的美國.md",
+      "x": 550,
+      "y": 200,
+      "width": 300,
+      "height": 140,
+      "color": "2"
+    },
+    {
+      "id": "file-modus",
+      "type": "file",
+      "file": "課程成果分析/BUSINESS PLAN-MODUS.md",
+      "x": -550,
+      "y": -400,
+      "width": 300,
+      "height": 140,
+      "color": "6"
+    },
+    {
+      "id": "file-questionnaire",
+      "type": "file",
+      "file": "課程成果分析/MY REPORT OF QUESTIONNAIRE.md",
+      "x": -550,
+      "y": 200,
+      "width": 300,
+      "height": 140,
+      "color": "3"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "text": "# 📚 課程成果知識地圖\n\n按 **學群** 分色，**連線** 代表跨檔案關聯\n\n🔵 會計 | 🟢 財金 | 🟠 商管 | 🔴 社科 | 🟣 語言",
+      "x": -100,
+      "y": -600,
+      "width": 500,
+      "height": 160,
+      "color": "0"
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "file-ifrs",
+      "fromSide": "right",
+      "toNode": "file-shipping",
+      "toSide": "left",
+      "color": "2",
+      "label": "★★★ 航運業財報分析"
+    },
+    {
+      "id": "e2",
+      "fromNode": "file-ifrs",
+      "fromSide": "right",
+      "toNode": "file-ma",
+      "toSide": "left",
+      "color": "2",
+      "label": "★★★ 會計準則與財報"
+    },
+    {
+      "id": "e3",
+      "fromNode": "file-ifrs",
+      "fromSide": "bottom",
+      "toNode": "file-ais",
+      "toSide": "top",
+      "color": "1",
+      "label": "★★ IFRS 導入需求"
+    },
+    {
+      "id": "e4",
+      "fromNode": "file-shipping",
+      "fromSide": "bottom",
+      "toNode": "file-usa",
+      "toSide": "top",
+      "color": "4",
+      "label": "★★ 全球總經與航運景氣"
+    },
+    {
+      "id": "e5",
+      "fromNode": "file-shipping",
+      "fromSide": "left",
+      "toNode": "file-ma",
+      "toSide": "top",
+      "color": "1",
+      "label": "★★ 財報分析方法"
+    },
+    {
+      "id": "e6",
+      "fromNode": "file-ais",
+      "fromSide": "right",
+      "toNode": "file-ma",
+      "toSide": "bottom",
+      "color": "1",
+      "label": "★★ 企業治理與內控"
+    },
+    {
+      "id": "e7",
+      "fromNode": "file-ais",
+      "fromSide": "right",
+      "toNode": "file-usa",
+      "toSide": "left",
+      "color": "4",
+      "label": "★★ 地緣政治風險"
+    },
+    {
+      "id": "e8",
+      "fromNode": "file-usa",
+      "fromSide": "left",
+      "toNode": "file-questionnaire",
+      "toSide": "right",
+      "color": "3",
+      "label": "★ 通膨與生活成本"
+    },
+    {
+      "id": "e9",
+      "fromNode": "file-modus",
+      "fromSide": "bottom",
+      "toNode": "file-questionnaire",
+      "toSide": "top",
+      "color": "6",
+      "label": "★ 消費行為分析"
+    },
+    {
+      "id": "e10",
+      "fromNode": "file-modus",
+      "fromSide": "right",
+      "toNode": "file-ma",
+      "toSide": "left",
+      "color": "6",
+      "label": "★ 規模經濟策略"
+    },
+    {
+      "id": "e11",
+      "fromNode": "file-modus",
+      "fromSide": "bottom",
+      "toNode": "file-ais",
+      "toSide": "left",
+      "color": "6",
+      "label": "★ ESG 永續發展"
+    }
+  ]
+}
